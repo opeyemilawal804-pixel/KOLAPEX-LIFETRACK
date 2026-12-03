@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KOLAPEX LIFETRACK</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="logo">K</div>
+            <div>
+                <h2>KOLAPEX</h2>
+                <span>LIFETRACK</span>
+            </div>
+        </div>
+
+        <p class="menu-label">MAIN MENU</p>
+
+        <nav>
+            <a href="#dashboard" class="active">⌂ Dashboard</a>
+            <a href="#habits">◈ Habits</a>
+            <a href="#goals">◎ Goals</a>
+            <a href="#activities">◷ Activities</a>
+            <a href="#journal">▤ Journal</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">K</div>
+                <div>
+                    <strong>My LifeTrack</strong>
+                    <small>Personal workspace</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <span class="eyebrow">PERSONAL DEVELOPMENT</span>
+                <h1>My Dashboard</h1>
+            </div>
+            <div id="currentDate"></div>
+        </header>
+
+        <section class="welcome" id="dashboard">
+            <div>
+                <span>YOUR LIFE. YOUR PROGRESS.</span>
+                <h2>Make every day count.</h2>
+                <p>Build good habits, achieve your goals and keep track of your journey.</p>
+            </div>
+            <div class="welcome-icon">✦</div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>TOTAL HABITS</span>
+                <h2 id="habitCount">0</h2>
+                <p>Habits created</p>
+            </div>
+
+            <div class="stat-card">
+                <span>COMPLETED TODAY</span>
+                <h2 id="completedCount">0</h2>
+                <p>Habits completed</p>
+            </div>
+
+            <div class="stat-card">
+                <span>ACTIVE GOALS</span>
+                <h2 id="goalCount">0</h2>
+                <p>Goals in progress</p>
+            </div>
+
+            <div class="stat-card">
+                <span>ACTIVITIES</span>
+                <h2 id="activityCount">0</h2>
+                <p>Activities recorded</p>
+            </div>
+        </section>
+
+        <section class="dashboard-grid">
+
+            <div class="panel" id="habits">
+                <div class="panel-heading">
+                    <div>
+                        <span class="eyebrow">DAILY ROUTINE</span>
+                        <h2>Habit Tracker</h2>
+                    </div>
+                    <span class="panel-icon">◈</span>
+                </div>
+
+                <form id="habitForm" class="form-row">
+                    <input id="habitInput" type="text" placeholder="Add a new habit..." required>
+                    <button type="submit">Add</button>
+                </form>
+
+                <div id="habitList"></div>
+            </div>
+
+            <div class="panel" id="goals">
+                <div class="panel-heading">
+                    <div>
+                        <span class="eyebrow">FUTURE PLANS</span>
+                        <h2>My Goals</h2>
+                    </div>
+                    <span class="panel-icon">◎</span>
+                </div>
+
+                <form id="goalForm" class="stack-form">
+                    <input id="goalInput" type="text" placeholder="Enter your goal..." required>
+                    <button type="submit">Create Goal</button>
+                </form>
+
+                <div id="goalList"></div>
+            </div>
+
+            <div class="panel" id="activities">
+                <div class="panel-heading">
+                    <div>
+                        <span class="eyebrow">YOUR DAILY RECORD</span>
+                        <h2>Activities</h2>
+                    </div>
+                    <span class="panel-icon">◷</span>
+                </div>
+
+                <form id="activityForm" class="stack-form">
+                    <input id="activityInput" type="text" placeholder="What did you do today?" required>
+                    <button type="submit">Record Activity</button>
+                </form>
+
+                <div id="activityList"></div>
+            </div>
+
+            <div class="panel" id="journal">
+                <div class="panel-heading">
+                    <div>
+                        <span class="eyebrow">YOUR THOUGHTS</span>
+                        <h2>Daily Journal</h2>
+                    </div>
+                    <span class="panel-icon">▤</span>
+                </div>
+
+                <form id="journalForm" class="stack-form">
+                    <input id="journalTitle" type="text" placeholder="Journal title..." required>
+                    <textarea id="journalContent" placeholder="Write about your day..." required></textarea>
+                    <button type="submit">Save Journal</button>
+                </form>
+
+                <div id="journalList"></div>
+            </div>
+
+        </section>
+
+        <footer>
+            © 2026 KOLAPEX LIFETRACK. ALL RIGHTS RESERVED.
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
